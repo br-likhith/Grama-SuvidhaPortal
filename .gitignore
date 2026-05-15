@@ -1,9 +1,29 @@
-.gradle/
-local.properties
+# Android Studio / IntelliJ
 .idea/
+.gradle/
 build/
 app/build/
-captures/
-.externalNativeBuild/
-.cxx/
 *.iml
+local.properties
+
+# Log files
+*.log
+
+# Gradle
+.gradle
+build/
+/captures/
+.externalNativeBuild
+.cxx
+
+# Device-specific files
+*.keystore
+!debug.keystore
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
