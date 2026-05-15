@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "145123286052",
+    "project_id": "gramasuvidha-a81cb",
+    "storage_bucket": "gramasuvidha-a81cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145123286052:android:21d3032759f1017a064cb1",
+        "android_client_info": {
+          "package_name": "com.keshava.gramasuvidha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCb5T-932kQ5q-AK97PtPfx8_EkqAffSAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
